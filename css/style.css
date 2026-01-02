@@ -1,0 +1,520 @@
+html {
+  font-size: 62.5%; /* Because 16px × 62.5% = 10px */
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+ul,
+ol,
+li {
+    margin: 0;
+    list-style: none;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --theme-color: #2861A5;
+    --theme-color-primary: #095C41;
+    --theme-regular-font:  "Roboto", sans-serif;
+    --theme-header-font-bold: "Roboto", sans-serif;
+}
+
+body {
+    font-family: var(--theme-regular-font);
+    font-weight: 400;
+    background: #fff;
+    color: #3b3b3b;
+}
+
+h1,h2,h3,h4,h5,h6{font-family: var(--theme-header-font-bold)}
+
+.mb-50{margin-bottom: 50px}
+.mt-50{margin-top: 50px}
+
+
+@media (min-width: 1440px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1200px;
+    }
+}
+
+@media (min-width: 1640px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1380px;
+    }
+}
+
+@media (min-width: 1840px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1580px;
+    }
+}
+
+@media (min-width: 2040px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1780px;
+    }
+}
+
+@media (min-width: 2240px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 1980px;
+    }
+}
+
+@media (min-width: 2440px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 2180px;
+    }
+}
+
+
+@media (min-width: 2640px) {
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+        max-width: 2380px;
+    }
+}
+
+
+/*================ Topbar ================*/
+.topbar{
+    background: var(--theme-color);padding: 2rem 0;color: #fff;
+}
+.topbar .logo img{max-height: 3rem}
+.topbar p {font-family: "Open Sans", sans-serif;font-size: 1.5rem}
+.topbar p span.small{font-family: "Big Shoulders", sans-serif;font-size: 1.7rem;font-weight: 300}
+.flagtxt img{max-height: 1.8rem}
+
+/*================ Update Box ================*/
+.updatesec{
+    padding: 3rem 0 4.5rem
+}
+.updatebox {
+    background: #FFFAD5;
+    border: 1px solid #F2DF7D;
+    font-size: 1.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 1.1rem 1.5rem;
+    gap: 5px;
+}
+.updatebox img {
+    max-height: 2rem;
+    margin-top: 3px;
+}
+.updatebox {font-weight: 600}
+.updatebox p span{color: #D60101;font-weight: 700}
+
+/*================ Main section ================*/
+.mainsec h1{
+    font-size: 4.2rem;line-height: normal;font-weight: 700;margin-bottom: 5px;
+}
+.right-padding{padding-right: 5rem}
+.dvdr{background: #EBEBEB;margin: 3.5rem 0;height: 1px;width: 100%}
+.highlight-txt{
+    background: #FFF281;
+    padding: 0px 5px;
+}
+.text-highlight{color: #095C41;font-weight: 600}
+
+.client-box{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center; 
+    gap:12px;
+    margin-bottom: 4rem;
+}
+.client-box p{
+    margin-bottom: 3px;
+    font-size: 1.5rem;
+    color: #777777;
+}
+.client-box p img{max-height: 1.6rem}
+.client-box .ratingtxt{color: #9A9A9A;font-size: 1.4rem;}
+
+
+.content h2 {
+    font-size: 3.2rem;
+    color: #000;
+    line-height: 4rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+.single-content h2 {
+    margin-top: 6rem;
+    margin-bottom: 3rem;
+}
+.content .sub-head{
+    font-size: 2rem;font-weight: 600;margin-top: 1.5rem
+}
+.content p{font-size: 1.7rem;margin-bottom: 3rem}
+
+.content ul {
+    margin: 0;
+    padding: 0;
+    margin-top: -10px;
+    padding-left: 18px;
+}
+.content ul li {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    list-style: disc;
+    line-height: 24px;
+}
+
+.image{
+    width: 100%;height: auto;overflow: hidden;margin-bottom: 4rem
+}
+.image img{width: 100%;height: 100%;object-fit: cover}
+.icon-wrapper{
+
+}
+.icon-wrapper {padding: 0 5rem}
+.icon-wrapper .iconbox{
+    display: flex;justify-content:  flex-start;align-items: center;gap:6rem;margin-bottom: 4.8rem
+}
+.icon-wrapper .iconbox img{width: 10.2rem;height: 10.2rem  }
+.icon-wrapper .iconbox h5{
+color: var(--theme-color-primary);font-size: 1.7rem;font-weight: 600
+}
+.icon-wrapper .iconbox p{font-size: 1.7rem}
+.imagebox{
+    margin-bottom: 4.2rem
+}
+.imagebox .img-header{
+    background: var(--theme-color-primary);color: #fff;text-align: center;padding: 1.4rem 1rem;
+}
+.imagebox .img-header h4{font-size: 3.2rem;font-weight: 700}
+.imagebox .imagebtm{background: #FAFAFA;padding: 3.5rem 4rem}
+.imagebox .imagebtm p{font-size: 1.7rem}
+.imagebox .imagebtm p span{color: var(--theme-color-primary);font-weight: 600}
+.imagebox .imagebtm p .big{font-size: 2rem}
+.rattingbox {margin-bottom: 5.5rem}
+.rattingbox img{max-height: 1.6rem;width:auto;}
+.rattingbox p{font-size: 1.3rem;font-family: "Open Sans", sans-serif;color: #454545}
+.rattingbox p span{font-weight: 700}
+.rattingbox p span.text-grey{color: #9A9A9A}
+
+
+.reviewsec{
+    padding-top: 5px
+}
+.reviewsec h2{
+    font-size: 3.2rem;font-weight: 800;margin-bottom: 5px;
+}
+
+.reviewbox{
+    padding:3rem 3.5rem;background: #FAFAFA;border-radius: 1rem;margin-bottom: 1.5rem
+}
+.reviewbox .starimg{max-height: 1.6rem;width: auto;margin-bottom: 1.2rem}
+.reviewbox .review-date{font-size: 1.6rem;margin-bottom: 1.2rem}
+.reviewbox .verified{color: #095C41;font-size: 1.7rem;font-weight: 600;margin-bottom: 5px}
+.reviewbox .review-txt{font-size: 1.7rem;}
+
+.clntbox{
+    gap:1rem;margin-bottom: 1.5rem
+}
+.clntbox p{font-size: 1.7rem;font-weight: 500}
+.clntbox .clnt-img{
+    width: 6.4rem;height: 6.4rem
+}
+
+.btnsec{margin-bottom: 9rem}
+.offrbtn {
+    font-size: 2rem;
+    font-family: "Open Sans", sans-serif;
+    color: #fff;
+    background: var(--theme-color-primary);
+    padding: 1.5rem 5rem;
+    font-weight: 700;
+    border-radius: 0.4rem;
+    margin: 1rem auto;
+    display: block;
+    width: 98%;
+    box-shadow: 0px 3px 0px #133422;
+    text-align: center;
+}
+.offrbtn:hover{color: #fff}
+.announcement-box{
+    background: #FDF0B1;border: 2px dashed #000;padding: 3rem 2.2rem;margin-bottom: 8.5rem;
+}
+.announcement-box p{font-size: 2rem}
+.announcement-box p:first-child{margin-bottom: 2.5rem}
+.text-red{color: #C50303;font-weight: 700}
+
+.ftsec {
+    padding: 6rem 0 5rem;
+    background: var(--theme-color-primary);
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+    
+}
+.ftsec p{font-size: 1.3rem;margin-bottom: 2rem}
+.ftsec .ft-txt{margin-bottom: 5rem}
+.ftsec p a {
+    color: #fff;
+    text-decoration: underline;
+}
+.ftsec img{max-height: 2.6rem;margin-top: 1rem}
+
+.rightpanel {
+    border: 1px solid #E3E3E3;
+    text-align: center;
+    padding: 4rem 2rem 3.5rem;
+    position: sticky;
+    top: 10px;
+}
+.rightpanel .offrbtn{    padding: 1.5rem 2rem;}
+.rightpanel .strimg {
+    max-height: 2rem;
+    margin-bottom: 2.3rem;
+}
+.rightpanel .logobox h1{font-size: 4.7rem;color: #000}
+.rightpanel .logobox h6{font-size: 2rem;font-family: "Poppins", sans-serif;}
+.rightpanel .reviewno {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-top: 5px;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+}
+.rattingimg{margin-top: 3.5rem}
+.rattingimg img{    width: 100%;
+    height: auto;}
+.featurebox h6 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 2rem auto;
+}
+.feature-txt{display: flex;justify-content: space-between;align-items: center;margin-bottom: 1.8rem}
+.feature-txt p{font-size: 1.5rem}
+.feature-txt img{max-height: 1.7rem}
+.feature-txt p:first-child{width: 60%;text-align: left;}
+
+@media screen and (min-width: 1600px) {
+  html {
+  font-size: 68%;
+} 
+.step-box h4 {    width: 16%;}
+.step-box p {    width: 84%;}
+}
+
+@media screen and (min-width:1800px) {
+  html {
+  font-size: 72%; 
+}     
+}
+
+@media screen and (min-width:2000px) {
+  html {
+  font-size: 74%; 
+}
+.step-box h4 {    width: 14%;}
+.step-box p {    width: 86%;}     
+}
+
+@media screen and (min-width:2200px) {
+  html {
+  font-size: 76%; 
+}     
+}
+
+@media screen and (min-width:2400px) {
+  html {
+  font-size: 82%; 
+}     
+}
+
+@media screen and (min-width:2600px) {
+  html {
+  font-size: 84%; 
+}     
+}
+
+@media screen and (min-width:2800px) {
+  html {
+  font-size: 86%; 
+}     
+}
+
+@media screen and (min-width:3000px) {
+  html {
+  font-size: 88%; 
+}     
+}
+
+@media screen and (min-width:3200px) {
+  html {
+  font-size: 90%; 
+}     
+}
+
+@media screen and (min-width:3400px) {
+  html {
+  font-size: 92%; 
+}     
+}
+@media screen and (min-width:3600px) {
+  html {
+  font-size: 94%; 
+}     
+}
+
+@media screen and (max-width: 1400px) {
+
+}
+
+
+@media screen and (max-width: 1200px) {
+
+}
+
+@media screen and (max-width: 1024px) {
+
+}
+
+
+@media only screen and (max-width:992px) {
+.right-padding{padding-right: 0}
+}
+
+@media screen and (max-width:767px) {
+.topbar .logo img {
+    max-height: 2.5rem;
+}
+.updatebox {
+    font-size: 1rem;
+    line-height: 2.5rem;
+    font-weight: 600;
+}
+.mainsec h1{font-size: 3.2rem;}
+.dvdr {    margin: 3.5rem 0;}
+.content h2{font-size: 2.2rem;    line-height: 3rem;}
+.icon-wrapper .iconbox{
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-direction: column;
+    text-align: center;
+}
+.content p {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+}
+.imagebox .img-header h4 {
+    font-size: 1.5rem;
+}
+.imagebox .imagebtm{    padding: 2.2rem 2rem;}
+.imagebox .imagebtm p {
+    font-size: 1.4rem;
+}
+.imagebox .imagebtm p .big {
+    font-size: 1.4rem;
+}
+.rattingbox p {
+    font-size: 1.2rem;
+}
+.rattingbox {
+    margin-bottom: 3.2rem;
+    padding: 0 1.6rem;
+}
+.reviewbox .client-details p, .reviewbox p {
+    font-size: 1.4rem;
+}
+.offrbtn {
+    font-size: 1.8rem;
+    width: 100%;
+    padding: 1rem 2rem;
+}
+.btnsec {
+    margin-bottom: 4.5rem;
+    padding: 0 1.6rem;
+}
+.ftsec p {
+    font-size: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+.right-padding{padding-right: 0}
+.mainsec .container {
+    padding: 0;
+    overflow-x: hidden;
+}
+.content , .client-box{
+    padding: 0 1.6rem;
+}
+
+.reviewsec{padding: 0 1.6rem;}
+.imagebox{padding: 0 1.6rem;}
+.rightpanel{position: relative;}
+}
+
+@media screen and (max-width:410px){
+.offrbtn{font-size: 1.6rem;}
+}
